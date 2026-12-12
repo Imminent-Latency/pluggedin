@@ -1,0 +1,18 @@
+{
+  "name": "spotify-youtube-sync",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Proof of concept: one-way Spotify playlist sync to YouTube, with a review queue for ambiguous matches.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/cli.js serve",
+    "sync": "node src/cli.js sync",
+    "status": "node src/cli.js status",
+    "test": "node --test test/*.test.js"
+  },
+  "optionalDependencies": {
+    "youtubei.js": "^18.3.0"
+  }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <h1>Spotify → YouTube Sync</h1>
+  <p class="note">Unofficial: uses your logged-in open.spotify.com session, which Spotify's terms don't allow. Read-only. The session token stays in this browser.</p>
+  <ul class="status">
+    <li id="st-server">Local app: checking…</li>
+    <li id="st-token">Spotify session: checking…</li>
+  </ul>
+
+  <section>
+    <h2>A · Read playlists with your session</h2>
+    <button id="list">List my playlists</button>
+    <div id="lists"></div>
+    <button id="send" hidden>Send selected to the app</button>
+  </section>
+
+  <section>
+    <h2>B · Captured while browsing</h2>
+    <p class="hint">Fallback if A fails: open a playlist on open.spotify.com and scroll to the end so every track loads. Tracks are copied from what the page already loaded.</p>
+    <div id="captures"></div>
+  </section>
+
+  <details><summary>Settings</summary>
+    <label>Local app address <input id="server" placeholder="http://127.0.0.1:8888"></label>
+    <button id="save">Save</button>
+  </details>
+  <p id="msg" role="status"></p>
+  <script src="popup.js"></script>
+</body></html>

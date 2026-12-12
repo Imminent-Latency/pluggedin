@@ -1,0 +1,13 @@
+# Example systemd unit for a periodic, unattended sync (official route only).
+# Install: copy both files to /etc/systemd/system/, adjust User and WorkingDirectory, then:
+#   systemctl daemon-reload && systemctl enable --now spotify-youtube-sync.timer
+[Unit]
+Description=One-way Spotify -> YouTube playlist sync
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=sync
+WorkingDirectory=/opt/spotify-youtube-sync
+ExecStart=/usr/bin/node src/cli.js sync
