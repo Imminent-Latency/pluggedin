@@ -31,7 +31,7 @@ No real accounts are used. See [[features/test-suite|Test Suite]].
 
 ## Keep the docs in step
 
-This repo keeps a doctrack vault in `.doctrack/`. Install the CLI once per machine with `npx github:liamstar97/doctrack`, then:
+This repo keeps a doctrack vault in `.doctrack/`. Claude Code sessions install the CLI automatically through the session-start hook; elsewhere, install it once per machine with `npx github:liamstar97/doctrack`. Then:
 
 ```bash
 doctrack impact <file>        # which notes describe a file you changed
